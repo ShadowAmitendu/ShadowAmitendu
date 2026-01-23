@@ -46,6 +46,6 @@
 - 💬 **Ask me about**: Python, C, and basic web development.  
 - 📫 **How to reach me**: [ShadowAmitendu on GitHub](https://github.com/ShadowAmitendu) or [Reddit](https://www.reddit.com/user/Shadow_Amitendu/).  
 - 😄 **Pronouns**: He/Him  
-- ⚡ **Games**: I Play Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, Valorant!.  
+- ⚡ **Games**: I Play Genshin Impact, Honkai: Star Rail, Zenless Zone Zero (a hoyoverse player).  
 
 ---
