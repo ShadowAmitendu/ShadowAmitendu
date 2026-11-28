@@ -24,17 +24,11 @@ I'm a Bachelor of Computer Applications (BCA) student at **Techno India Hooghly 
 **Bachelor of Computer Applications (BCA)**  
 Techno India Hooghly Campus | MAKAUT
 
-| Semester | SGPA |
-|:---:|:---:|
-| 1st | 7.82 |
-| 2nd | 7.77 |
-| 3rd | 7.10 |
-| 4th | 7.39 |
-| 5th | 7.32 |
-| 6th | 6.86 |
-| 7th | |
-| 8th | |
-| **Overall CGPA (Till 6th Sem)** | **7.38** |
+| 1st (SGPA) | 2nd (SGPA) | 3rd (SGPA) | 4th (SGPA) | 5th (SGPA) | 6th (SGPA) | 7th (SGPA) | 8th (SGPA) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 7.82 | 7.77 | 7.10 | 7.39 | 7.32 | 6.86 | — | — |
+
+**Overall CGPA (Till 6th Semester): 7.38**
 
 *Academic performance updated through the 6th semester.*
 
