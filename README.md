@@ -26,9 +26,9 @@ Techno India Hooghly Campus | MAKAUT
 
 | 1st (SGPA) | 2nd (SGPA) | 3rd (SGPA) | 4th (SGPA) | 5th (SGPA) | 6th (SGPA) | 7th (SGPA) | 8th (SGPA) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 7.82 | 7.77 | 7.10 | 7.39 | 7.32 | 6.86 | — | — |
+| 8.23 | 8.09 | 7.67 | 8.09 | 7.86 | 8.05 | — | — |
 
-**Overall CGPA (Till 6th Semester): 7.38**
+**Overall CGPA (Till 6th Semester): 8.00 CGPA**
 
 *Academic performance updated through the 6th semester.*
 
